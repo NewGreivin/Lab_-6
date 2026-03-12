@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administrador básico de tareas</title>
+  <link id="tema" rel="stylesheet" href="css/light.css">
+</head>
+<body>
+  <header class="encabezado">
+    <div>
+      <h1>Administrador básico de tareas</h1>
+      <p>Laboratorio base para practicar JavaScript, formularios y DOM.</p>
+    </div>
+    <button id="btnTema" type="button">Cambiar tema</button>
+  </header>
+
+  <main class="contenedor">
+    <section class="panel formulario-panel">
+      <h2>Registrar tarea</h2>
+      <form id="formTarea">
+        <div class="campo">
+          <label for="titulo">Título de la tarea</label>
+          <input type="text" id="titulo" name="titulo" placeholder="Ejemplo: Estudiar JavaScript">
+        </div>
+
+        <div class="campo-grid">
+          <div class="campo">
+            <label for="categoria">Categoría</label>
+            <select id="categoria" name="categoria">
+              <option value="">Seleccione una opción</option>
+              <option value="Académica">Académica</option>
+              <option value="Personal">Personal</option>
+              <option value="Recordatorio">Recordatorio</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="prioridad">Prioridad</label>
+            <select id="prioridad" name="prioridad">
+              <option value="">Seleccione una opción</option>
+              <option value="Alta">Alta</option>
+              <option value="Media">Media</option>
+              <option value="Baja">Baja</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="campo-grid">
+          <div class="campo">
+            <label for="fechaLimite">Fecha límite</label>
+            <input type="date" id="fechaLimite" name="fechaLimite">
+          </div>
+
+          <div class="campo">
+            <label for="estado">Estado</label>
+            <select id="estado" name="estado">
+              <option value="Pendiente">Pendiente</option>
+              <option value="En progreso">En progreso</option>
+              <option value="Completada">Completada</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="campo">
+          <label for="descripcion">Descripción</label>
+          <textarea id="descripcion" name="descripcion" rows="4" maxlength="120" placeholder="Escriba una breve descripción"></textarea>
+          <small id="contadorDescripcion">0 / 120 caracteres</small>
+        </div>
+        
+        <div class="acciones-formulario">
+          <button type="submit">Agregar tarea</button>
+          <button type="reset" id="btnLimpiar">Limpiar</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel resumen-panel">
+      <h2>Resumen</h2>
+      <div class="estadisticas">
+        <article>
+          <h3>Total</h3>
+          <p id="totalTareas">0</p>
+        </article>
+        <article>
+          <h3>Completadas</h3>
+          <p id="tareasCompletadas">0</p>
+        </article>
+        <article>
+          <h3>Tema actual</h3>
+          <p id="temaActual">Claro</p>
+        </article>
+      </div>
+
+      <h2>Lista de tareas</h2>
+      <div id="contenedorTareas" class="lista-tareas">
+        <p class="vacio">Aún no hay tareas registradas.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
