@@ -12,13 +12,13 @@
       <h1>Administrador básico de tareas</h1>
       <p>Laboratorio base para practicar JavaScript, formularios y DOM.</p>
     </div>
-    <button id="btnTema" type="button">Cambiar tema</button>
+    <button id="btnTema" type="button" onclick="CambiarTema()">☀️</button>
   </header>
 
   <main class="contenedor">
     <section class="panel formulario-panel">
       <h2>Registrar tarea</h2>
-      <form id="formTarea">
+      <form id="formTarea" onsubmit="AgregarTarea(event)">
         <div class="campo">
           <label for="titulo">Título de la tarea</label>
           <input type="text" id="titulo" name="titulo" placeholder="Ejemplo: Estudiar JavaScript">
